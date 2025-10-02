@@ -1,0 +1,1927 @@
+
+<!doctype html>
+<html class="no-js" lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="x-ua-compatible" content="ie=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="">
+
+  <!-- Site Title -->
+  <title>Aisitez</title>
+
+  <!-- Place favicon.ico in the root directory -->
+  <link rel="shortcut icon" type="image/x-icon" href="assets/images/fav.png">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
+
+
+  <!-- CSS here -->
+  <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/css/animate.min.css">
+  <link rel="stylesheet" href="assets/css/ainex-icons.css">
+  <link rel="stylesheet" href="assets/css/nice-select.css">
+  <link rel="stylesheet" href="assets/css/swiper.min.css">
+  <link rel="stylesheet" href="assets/css/venobox.min.css">
+  <link rel="stylesheet" href="assets/css/meanmenu.css">
+  <link rel="stylesheet" href="assets/css/main.css">
+</head>
+ <style>
+  .modal-backdrop {
+  
+    height: auto !important;
+    background-color: transparent !important;
+}
+.form-options {
+  display: flex;
+  justify-content: space-between; /* Push left and right */
+  align-items: center;           /* Align vertically */
+  margin-top: 10px;              /* Optional spacing */
+}
+
+.form-options .checkbox {
+  margin: 0; /* remove extra spacing */
+}
+
+.form-options .omb_forgotPwd {
+  margin: 0; /* keep inline */
+}
+.login-bg {
+  margin-top: 10px;
+}
+
+.login-btn {
+  background-color: #ff007f;
+  border:1px solid #ff007f
+}
+.user-input {
+  border:1px solid #212529;
+}
+.login-bg-btn {
+  background-color: #ff007f !important;
+  border:1px solid #ff007f !important;
+}
+.question-mark {
+  color: #ff007f;
+  font-size: 23px;
+}
+.header-right-item ul {
+  list-style-type: none;
+  margin: 0px;
+  padding: 0px;
+}
+.header-right-item ul li {
+  display: inline;
+}
+ </style>
+<body>
+  <div class="body-overlay"></div>
+
+  <!-- Preloader Start -->
+  <div class="preloader is-loading">
+    <div class="loading-container">
+      <div class="loading"></div>
+      <div id="loading-icon"><img src="assets/images/logos/logo-icon.webp" alt="Loading"></div>
+    </div>
+  </div>
+  <!-- Preloader end -->
+
+  <!-- back to top start -->
+  <div class="back-to-top-wrapper">
+    <button id="back_to_top" type="button" class="back-to-top-btn">
+      <span>
+        <i class="fa fa-rocket" aria-hidden="true"></i>
+
+      </span>
+    </button>
+  </div>
+  <!-- back to top end -->
+
+  <!-- start: Search Popup -->
+  <div class="search_popup">
+    <div class="search_close">
+      <button type="button" class="search_close_btn">
+        <svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M17 1L1 17" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+            stroke-linejoin="round" />
+          <path d="M1 1L17 17" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+            stroke-linejoin="round" />
+        </svg>
+      </button>
+    </div>
+    <div class="container">
+      <div class="row">
+        <div class="col-xxl-12">
+          <div class="tj_search_wrapper">
+            <div class="search_form">
+              <form action="#">
+                <div class="search_input">
+                  <h4 class="title">Search Projects, Service or Blog.</h4>
+                  <div class="search-box">
+                    <input class="search-input-field" type="search" placeholder="Search here..." required="">
+                    <button type="submit">
+                     <i class="fa fa-search"></i>
+                    </button>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="search-popup-overlay"></div>
+  <!-- end: Search Popup -->
+
+  <!-- start: Hamburger Menu -->
+  <div class="hamburger-area d-lg-none">
+    <div class="hamburger_bg" data-bg-image="assets/images/funfact/bg-funfact.webp"></div>
+    <div class="hamburger_wrapper">
+      <div class="hamburger_inner">
+        <div class="hamburger_top d-flex align-items-center justify-content-between">
+          <div class="hamburger_logo">
+            <a href="#" class="mobile_logo">
+              <img src="assets/images/logos/logo.png" alt="Logo">
+            </a>
+          </div>
+          <div class="hamburger_close">
+            <button class="hamburger_close_btn">
+              <svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M17 1L1 17" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                  stroke-linejoin="round" />
+                <path d="M1 1L17 17" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg>
+            </button>
+          </div>
+        </div>
+        <div class="hamburger_menu">
+          <div class="mobile_menu"></div>
+        </div>
+        <div class="hamburger-infos">
+          <h5 class="hamburger-title">Contact Info</h5>
+          <div class="contact-info">
+            <div class="contact-item">
+              <span class="subtitle">Phone</span>
+              <a class="contact-link" href="tel:">808-909-1313</a>
+            </div>
+            <div class="contact-item">
+              <span class="subtitle">Email</span>
+              <a class="contact-link" href="mailto:">info@aisitez.com</a>
+            </div>
+            <div class="contact-item">
+              <span class="subtitle">Location</span>
+              <span class="contact-link">US</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="hamburger-socials">
+        <h5 class="hamburger-title">Follow Us</h5>
+        <div class="social-links style-2">
+          <ul>
+            <li><a href="https://www.facebook.com/" target="_blank"><i class="tji-facebook"></i></a></li>
+            <li><a href="https://www.linkedin.com/" target="_blank"><i class="tji-linkedin"></i></a></li>
+            <li><a href="https://www.instagram.com/" target="_blank"><i class="tji-instagram"></i></a></li>
+            <li><a href="https://x.com/" target="_blank"><i class="tji-x-twitter"></i></a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- end: Hamburger Menu -->
+
+  <!-- start: Header Area -->
+  <header class="header-area header-1 header-absolute">
+    <div class="header-top">
+      <div class="container-fluid">
+        <div class="row">
+          <div class="col-12">
+            <div class="header-top-content">
+              <p class="topbar-text"><i class="fa-solid fa-lightbulb"></i>Innovating Tomorrow, Today <a href="#">Click
+                  here</a> <i class="fa-solid fa-arrow-right"></i>
+
+              </p>
+              <div class="header-info">
+                <div class="info-item">
+                  <span><i class="fa-solid fa-envelope"></i>
+</span>
+                  <a href="mailto:">hello@aisitez.com</a>
+                </div>
+                <div class="info-item">
+                  <span><i class="fa-solid fa-phone"></i>
+</span>
+                  <a href="tel:">+1 6826664456</a>
+                </div>
+                <div class="info-item">
+                  <div class="social-links">
+
+                    <ul>
+
+
+                   
+
+
+                      <!---<li><a href="https://www.instagram.com/" target="_blank">IN</a></li>
+                      <li><a href="https://www.linkedin.com/" target="_blank">LN</a></li>
+                      <li><a href="https://x.com/" target="_blank">TW</a></li>--->
+                    </ul>
+
+                  </div>
+                </div>
+
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="header-bottom">
+      <div class="container-fluid">
+        <div class="row">
+          
+              <div class="col-12">
+            <div class="header-wrapper">
+              <!-- site logo -->
+              <div class="site_logo">
+                <a class="logo" href="index.html"><img src="assets/images/logos/logo-sm.png" alt="Logo"></a>
+              </div>
+
+              <!-- navigation -->
+              <div class="menu-area d-none d-lg-inline-flex align-items-center">
+                <nav id="mobile-menu" class="mainmenu" style="display: block;">
+                  <ul>
+                   <li class="has-dropdown"><a href="#">Home Automation   <i class="fa fa-caret-down"></i></a>
+                        <ul class="sub-menu">
+                          <li><a href="#"> Electric Energy Automation</a></li>
+                          <li><a href="#"> Smart Water System </a></li>
+                           <li><a href="#"> Sweage and Waste Management </a></li>
+                             <li><a href="#"> Safety and Security Automation </a></li>
+                             <li><a href="#"> Centralized Media system </a></li>
+                              <li><a href="#"> Smart HVAC and Lights </a></li>
+                               <li><a href="#"> Network and Access Management </a></li>
+                            <!---<li><a href="https://d1hwplyxrmsk20.cloudfront.net/Dashboard/index.html">   Dashboards</a></li>
+                               <li><a href="https://d1hwplyxrmsk20.cloudfront.net/LiveDashboard/index.html">   Live Dashboard</a></li>--->
+                            
+                          <!---<li><a href="#">  Voice assistants</a></li>
+                            <li><a href="#">   Device organization</a></li>
+                            <li><a href="#">    Energy management</a></li>
+                             <li><a href="#">    Advanced configuration</a></li>--->
+                        </ul>
+                      </li>
+                      <li class="has-dropdown"><a href="#">Integrations</a>
+                       
+                      </li>
+                        <li class="has-dropdown"><a href="https://d1hwplyxrmsk20.cloudfront.net/LiveDashboard/index.html">Live Dashboard   <i class="fa fa-caret-down"></i></a>
+                        <ul class="sub-menu">
+                          
+                            <!---<li><a href="https://d1hwplyxrmsk20.cloudfront.net/Dashboard/index.html">   Dashboards</a></li>
+                               <li><a href="https://d1hwplyxrmsk20.cloudfront.net/LiveDashboard/index.html">   Live Dashboard</a></li>--->
+                            
+                          <!---<li><a href="#">  Voice assistants</a></li>
+                            <li><a href="#">   Device organization</a></li>
+                            <li><a href="#">    Energy management</a></li>
+                             <li><a href="#">    Advanced configuration</a></li>--->
+                        </ul>
+                      </li>
+
+                      <li class="has-dropdown"><a href="#">Demo   <i class="fa fa-caret-down"></i></a>
+                        <ul class="sub-menu">
+                          <li><a href="#"> Schedule Demo</a></li>
+                          <li><a href="https://d1hwplyxrmsk20.cloudfront.net/Dashboard/index.html"> Dashboard Demo </a></li>
+                        </ul>
+                      </li>
+                        <li class="has-dropdown"><a href="#">Devices   <i class="fa fa-caret-down"></i></a>
+                        <ul class="sub-menu">
+                          <li><a href="#"> Solar Panel</a></li>
+                          <li><a href="#"> Battery </a></li>
+                          <li><a href="#"> Water Systems </a></li>
+                          <li><a href="#"> Sweage Systems </a></li>
+                          <li><a href="#"> Home Theaters </a></li>
+                          <li><a href="#"> Curtains </a></li>
+                          <li><a href="#"> Lights</a></li>
+                            <li><a href="#"> Cameras</a></li>  
+                            <li><a href="#"> Motion Sensor</a></li>
+                            <li><a href="#"> Weather</a></li>
+                        </ul>
+                      </li>
+                        <li class="has-dropdown"><a href="#">Integrator   <i class="fa fa-caret-down"></i></a>
+                        <ul class="sub-menu">
+                          <li><a href="#"> MCP </a></li>
+                          <li><a href="#"> MQTT </a></li>
+                          <li><a href="#"> HTPS </a></li>
+                          <li><a href="#"> MODBUS </a></li>
+                          <li><a href="#"> Z-WAVE </a></li>
+                          <li><a href="#"> Bluetooth </a></li>
+                          <li><a href="#"> WIFI</a></li>
+                            <li><a href="#"> Eternet</a></li>  
+                            <li><a href="#">Google Assistant</a></li>
+                            <li><a href="#"> MS CoPilot</a></li>
+                            <li><a href="#"> Amazon Alexa</a></li>
+                        </ul>
+                      </li>
+                 
+                 
+                  
+                    
+                    
+                  </ul>
+                </nav>
+              </div>
+
+              <!-- header right info -->
+              <div class="header-right-item d-none d-lg-inline-flex">
+                  <ul class="d-flex align-items-center gap-3">
+                     <li><a href="#"><i class="fa-regular fa-circle-question question-mark"></i></a>
+                      </li>
+                      <li><a href="#"><i class="fa-solid fa-globe question-mark"></i></a>
+                      </li>
+                      <li><a href="login.html"><i class="fa-regular fa-circle-user question-mark"></i></a>
+                      </li>
+                  </ul>
+              </div>
+
+              <!-- menu bar -->
+              <div class="menu_bar mobile_menu_bar d-lg-none">
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
+            </div>
+          </div>
+
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+  <!-- end: Header Area -->
+
+  <!-- start: Header Area -->
+  <header class="header-area header-1 header-duplicate header-sticky">
+    <div class="header-bottom">
+      <div class="container-fluid">
+        <div class="row">
+          <div class="col-12">
+            <div class="header-wrapper">
+              <!-- site logo -->
+              <div class="site_logo">
+                <a class="logo" href="#"><img src="assets/images/logos/logo.png" alt="Logo"></a>
+              </div>
+
+              <!-- navigation -->
+              <div class="menu-area d-none d-lg-inline-flex align-items-center">
+                <nav class="mainmenu">
+                  <ul>
+                    <li class="has-dropdown current-menu-ancestor"><a href="#">Home</a>
+                      <!---<ul class="sub-menu">
+                        <li class="current-menu-item"><a href="#">Home 01</a></li>
+                        <li><a href="#">Home 02</a></li>
+                        <li><a href="#">Home 03</a></li>
+                        <li><a href="#">Home 04</a></li>
+                        <li><a href="#">Home 05</a></li>
+                        <li><a href="#">Home 06</a></li>
+                      </ul>---->
+                    </li>
+                    <li class="has-dropdown"><a href="#">Getting started</a>
+                      <!---<ul class="sub-menu">
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Team</a></li>
+                        <li><a href="#">Team Details</a></li>
+                        <li><a href="#">Faq</a></li>
+                        <li><a href="#">Pricing Page</a></li>
+                        <li><a href="#">Error 404</a></li>
+                      </ul>---->
+                    </li>
+                    <li class="has-dropdown"><a href="#">Documentation<i class="fa fa-caret-down"></i></a>
+                      <ul class="sub-menu">
+                        <li><a href="#">  Installation</a></li>
+                        <li><a href="#"> Automations</a></li>
+                          <li><a href="https://aisitez.com/Dashboard">   Dashboards</a></li>
+                        <li><a href="#">  Voice assistants</a></li>
+                          <li><a href="#">   Device organization</a></li>
+                          <li><a href="#">    Energy management</a></li>
+                           <li><a href="#">    Advanced configuration</a></li>
+                      </ul>
+                    </li>
+                    <li class="has-dropdown"><a href="#">Integrations</a>
+                      <!---<ul class="sub-menu">
+                        <li><a href="#">Projects</a></li>
+                        <li><a href="#">Project Details</a></li>
+                      </ul>--->
+                    </li>
+                    <li class="has-dropdown"><a href="#">Blog</a>
+                      <!---<ul class="sub-menu">
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Blog Details</a></li>
+                      </ul>--->
+                    </li>
+                    <li><a href="#">Need help?</a></li>
+                  </ul>
+                </nav>
+              </div>
+
+              <!-- header right info -->
+              <div class="header-right-item d-none d-lg-inline-flex">
+                <div class="header-search">
+                  <button class="search">
+                    <i class="tji-search"></i> Search
+                  </button>
+                </div>
+                   <!-----
+                <div class="header-button">
+                  <a class="tj-primary-btn" href="#">
+                    <div class="btn-inner">
+                      <span class="btn-icon h-icon"><i class="tji-arrow-right"></i></span>
+                      <span class="btn-text">Get In Touch</span>
+                      <span class="btn-icon"><i class="tji-arrow-right"></i></span>
+                    </div>
+                  </a>
+                </div>--->
+
+
+              </div>
+
+              <!-- menu bar -->
+              <div class="menu_bar mobile_menu_bar d-lg-none">
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+  <!-- end: Header Area -->
+
+  <main id="primary" class="site-main">
+    <!-- start: Banner Section -->
+    <!--<section class="tj-banner-section">
+      <div class="banner-content-area">
+        <div class="banner-col">
+          <div class="banner-content">
+            <h1 class="banner-title text-anim">Integrated Smart Home & BMS solutions.  <span><img class="wow fadeInRight" data-wow-delay="0.65s"
+                  src="assets/images/hero/profile.webp" alt="Image"></span> Comfort, Security & Sustainability.
+            </h1>
+          </div>
+        </div>
+        <div class="banner-col">
+          <div class="banner-highlight wow fadeInUp" data-wow-delay=".2s" data-wow-duration="0.8s">
+            <div class="banner-video">
+              <video loop muted autoplay playsinline poster="assets/images/hero/hero-video-thumb.webp">
+                <source src="assets/video/hero.mp4" type="video/mp4">
+              </video>
+            </div>
+            <div class="heighlight-content">
+              <h6>Best Recognized:</h6>
+              <div class="heighlight-inner">
+                <div class="countup-item">
+                  <div class="inline-content">
+                    <span class="counter">20</span>
+                    <span class="count-plus">K</span>
+                  </div>
+                  <span class="count-text">Connected Homes.</span>
+                </div>
+                <div class="countup-item">
+                  <div class="inline-content">
+                    <span class="counter">80</span>
+                    <span class="count-plus">%</span>
+                  </div>
+                  <span class="count-text">Realized Projects.</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="banner-scroll wow fadeIn" data-wow-delay=".3s">
+          <a href="#client" class="scroll-down">
+            <span><i class="fa fa-angle-down" aria-hidden="true"></i></span>
+            Learn More
+          </a>
+        </div>
+      </div>
+      <div class="banner-img-area-1 wow fadeInUp" data-wow-delay=".4s" data-wow-duration="0.8s">
+        <div class="banner-img">
+          <img src="assets/images/hero/hero-img.webp" alt="Image">
+        </div>
+        <div class="collab-text">
+          <span><i class="fa-solid fa-paper-plane"></i> </span>
+          <p class="desc">Collaborative Minds, Creative Hearts.</p>
+        </div>
+      </div>
+    </section>--->
+    <!-- end: Banner Section -->
+
+    <!-- start: Client Section -->
+   <!---- <section id="client" class="tj-client-section section-gap wow fadeInUp" data-wow-delay=".4s"
+      data-wow-duration="0.8s">
+      <div class="container">
+        <div class="row">
+          <div class="col-12">
+            <div class="client-content wow fadeInUp" data-wow-delay=".3s">
+              <h5 class="sec-title"> <i class="fa fa-spinner" aria-hidden="true"></i>
+<span class="">2000+</span> 
+                Trusted Client over the World
+              </h5>
+            </div>
+            <div class="swiper client-slider">
+              <div class="swiper-wrapper">
+                <div class="swiper-slide client-item">
+                  <div class="client-logo">
+                    <img src="assets/images/brands/brand-1.webp" alt="Image">
+                  </div>
+                </div>
+                <div class="swiper-slide client-item">
+                  <div class="client-logo">
+                    <img src="assets/images/brands/brand-2.webp" alt="Image">
+                  </div>
+                </div>
+                <div class="swiper-slide client-item">
+                  <div class="client-logo">
+                    <img src="assets/images/brands/brand-3.webp" alt="Image">
+                  </div>
+                </div>
+                <div class="swiper-slide client-item">
+                  <div class="client-logo">
+                    <img src="assets/images/brands/brand-4.webp" alt="Image">
+                  </div>
+                </div>
+                <div class="swiper-slide client-item">
+                  <div class="client-logo">
+                    <img src="assets/images/brands/brand-5.webp" alt="Image">
+                  </div>
+                </div>
+                <div class="swiper-slide client-item">
+                  <div class="client-logo">
+                    <img src="assets/images/brands/brand-6.webp" alt="Image">
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>-->
+    <!-- end: Client Section -->
+
+    <!-- start: About Section -->
+   <!---- <section class="tj-about-section">
+      <div class="container">
+        <div class="row">
+          <div class="col-xl-4 col-lg-5 order-lg-1 order-2">
+            <div class="about-img wow fadeInLeft" data-wow-delay=".3s" data-wow-duration="0.8s">
+              <img src="assets/images/about/about-us.png" alt="Image">
+            </div>
+          </div>
+          <div class="col-xl-8 col-lg-7 order-lg-2 order-1">
+            <div class="about-content-area">
+              <div class="sec-heading">
+                <span class="sub-title wow fadeInUp" data-wow-delay=".3s"><i class="fa fa-star" aria-hidden="true"></i>
+About our
+                  Company</span>
+                <h2 class="sec-title title-highlight">Driving Innovation <img src="assets/images/about/about-us-s.png"
+                    alt="Image">
+                  Through AI and Technology, Delivering Our Tailored <img src="assets/images/about/title-img-2.webp"
+                    alt="Image"> Solutions are Best that Transform Next Businesses and Enhance Efficient Level Seam
+                  Effective & Sustainable</h2>
+              </div>
+              <div class="about-bottom-area wow fadeInUp" data-wow-delay=".4s" data-wow-duration="0.8s">
+                <ul class="list-style-1">
+                  <li>AI and Its Real-World Applications</li>
+                  <li>Intelligent Technology for Business and Infrastructure </li>
+                  <li>Modern Solutions in AI and Data Analytics</li>
+                  <li>Data-Driven Decision Making</li>
+                  <li>PInnovations in Applied Artificial Intelligence</li>
+                </ul>
+                <div class="btn-hover-wrapper">
+                  <a class="about-btn btn-hover-inner" href="#">
+                    <span class="text-wrap">
+                      <span class="btn-text"><span>Explore Us More</span></span>
+                      <span class="btn-icon"><span><i class="fa-solid fa-arrow-right-long"></i>
+</span></span>
+                    </span>
+                    <img src="assets/images/about/about.png" alt="Image">
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>--->
+    <!-- end: About Section -->
+
+    <!-- start: Countup Section -->
+    <!--<section class="tj-countup-section section-gap">
+      <div class="container">
+        <div class="row">
+          <div class="col-12">
+            <div class="sec-heading sec-heading-centered">
+              <span class="sub-title wow fadeInUp" data-wow-delay="0.3s">
+                <i class="fa fa-star" aria-hidden="true"></i>
+                Cutting-edge
+                solutions</span>
+              <h2 class="sec-title text-anim">The Intelligent Choice for Business</h2>
+            </div>
+          </div>
+        </div>
+        <div class="row row-gap-4">
+          <div class="col-lg-4">
+            <div class="countup-item-wrap">
+              <div class="countup-item style-1">
+                <div class="inline-content">
+                  <span class="counter">10</span>
+                  <span class="count-plus">K+</span>
+                </div>
+                <span class="count-text">Engaged Customers</span>
+                <p class="desc">Our customers are not just clients—they are active participants in our journey.</p>
+                <span class="count-icon">
+               <i class="fa fa-thumbs-up" aria-hidden="true"></i>
+
+
+
+
+
+
+                </span>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4">
+            <div class="countup-item-wrap">
+              <div class="countup-item style-1">
+                <div class="inline-content">
+                  <span class="counter">800</span>
+                  <span class="count-plus">+</span>
+                </div>
+                <span class="count-text">Customer Success Stories</span>
+                <p class="desc">Our customers are not just clients—they are active participants in our journey.</p>
+                <span class="count-icon">
+                  <i class="fa fa-trophy" aria-hidden="true"></i>
+
+                </span>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4">
+            <div class="countup-item-wrap">
+              <div class="countup-item style-1">
+                <div class="inline-content">
+                  <span class="counter">250</span>
+                  <span class="count-plus">+</span>
+                </div>
+                <span class="count-text">Team of Professionals</span>
+                <p class="desc">Our customers are not just clients—they are active participants in our journey.</p>
+                <span class="count-icon">
+                  <i class="fa fa-users" aria-hidden="true"></i>
+
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>--->
+    <!-- end: Countup Section -->
+
+    <!-- start: Service Section -->
+    <section class="tj-service-section section-gap section-gap-x">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-4">
+            <div class="content-wrap sticky-lg-top">
+              <div class="sec-heading">
+                <span class="sub-title wow fadeInUp" data-wow-delay="0.3s">
+                 
+<i class="fa fa-star" aria-hidden="true"></i>
+                 Our Services
+</span>
+                <h2 class="sec-title text-anim">Best Innovative Solution for Modern Businesses</h2>
+              </div>
+              <p class="desc wow fadeInUp" data-wow-delay=".3s">Specialize in delivering AI-powered solution <br>
+                revolutionize the businesses.</p>
+              <a class="tj-primary-btn d-none d-lg-inline-flex wow fadeInUp" data-wow-delay=".4s" href="#">
+                <div class="btn-inner">
+                  <span class="btn-icon h-icon">
+                   <i class="fa fa-arrow-right" aria-hidden="true"></i>
+
+                  </span>
+                  <span class="btn-text">Explore More</span>
+                  <span class="btn-icon">
+                   <i class="fa fa-arrow-right" aria-hidden="true"></i>
+
+                  </span>
+                </div>
+              </a>
+            </div>
+          </div>
+          <div class="col-lg-8">
+            <div class="service-wrapper wow fadeInUp" data-wow-delay=".4s">
+              <div class="service-item-wrap">
+                <div class="service-item style-1">
+                  <div class="service-img">
+                    <img src="assets/images/service/service-1.png" alt="Image">
+                    <span class="item-count">01.</span>
+                  </div>
+                  <div class="service-content">
+                    <h3 class="title"><a href="#">Solar power</a></h3>
+                    <p class="desc">AI is transforming the solar energy industry by making solar power more efficient, reliable, and cost-effective. AI-powered systems can analyze vast amounts of data to optimize every stage of the solar process, from design to maintenance and integration with the power grid.</p>
+                    <ul class="list-style-2">
+                      <li>Forecasting and Grid Management </li>
+                      <li>predict solar energy output</li>
+                      <li>Manufacturing and Material Discovery</li>
+                    </ul>
+                  </div>
+                  <a class="service-link" href="#">
+                    <span>
+                      <i class="fa fa-long-arrow-right" aria-hidden="true"></i>
+
+                    </span>
+                  </a>
+                </div>
+              </div>
+              <div class="service-item-wrap">
+                <div class="service-item style-1">
+                  <div class="service-img">
+                    <img src="assets/images/service/service-2.png" alt="Image">
+                    <span class="item-count">02.</span>
+                  </div>
+                  <div class="service-content">
+                    <h3 class="title"><a href="#">Electric battery</a></h3>
+                    <p class="desc">An electric battery is a device that converts stored chemical energy into electrical energy through an electrochemical reaction.</p>
+                    <ul class="list-style-2">
+                      <li>Anode</li>
+                      <li>Cathode</li>
+                      <li>Energy Density</li>
+                    </ul>
+                  </div>
+                  <a class="service-link" href="#">
+                    <span>
+                     <i class="fa fa-long-arrow-right" aria-hidden="true"></i>
+
+                    </span>
+                  </a>
+                </div>
+              </div>
+              <div class="service-item-wrap">
+                <div class="service-item style-1">
+                  <div class="service-img">
+                    <img src="assets/images/service/service-3.png" alt="Image">
+                    <span class="item-count">03.</span>
+                  </div>
+                  <div class="service-content">
+                    <h3 class="title"><a href="#">Water </a></h3>
+                    <p class="desc">Water exists in three main states: solid (ice), liquid (water), and gas (steam or vapor). It is often called the "universal solvent" because of its ability to dissolve many different substances.</p>
+                    <ul class="list-style-2">
+                      <li>Chemical Formula: H <sub>2</sub> O</li>
+                      <li>Universal Solvent</li>
+                      <li>Properties: It has a high specific heat capacity</li>
+                    </ul>
+                  </div>
+                  <a class="service-link" href="#">
+                    <span>
+                    <i class="fa fa-long-arrow-right" aria-hidden="true"></i>
+
+                    </span>
+                  </a>
+                </div>
+              </div>
+              <div class="service-item-wrap">
+                <div class="service-item style-1">
+                  <div class="service-img">
+                    <img src="assets/images/service/service-5.png" alt="Image">
+                    <span class="item-count">04.</span>
+                  </div>
+                  <div class="service-content">
+                    <h3 class="title"><a href="#">HVAC</a></h3>
+                    <p class="desc">HVAC stands for Heating, Ventilation, and Air Conditioning. It's a comprehensive system that manages the indoor environment of buildings.</p>
+                    <ul class="list-style-2">
+                      <li>Heating</li>
+                      <li>Ventilation</li>
+                      <li>Air Conditioning</li>
+                    </ul>
+                  </div>
+                  <a class="service-link" href="#">
+                    <span>
+                      <i class="fa fa-long-arrow-right" aria-hidden="true"></i>
+
+                    </span>
+                  </a>
+                </div>
+              </div>
+               <div class="service-item-wrap">
+                <div class="service-item style-1">
+                  <div class="service-img">
+                    <img src="assets/images/service/service-4.png" alt="Image">
+                    <span class="item-count">05.</span>
+                  </div>
+                  <div class="service-content">
+                    <h3 class="title"><a href="#">Lights</a></h3>
+                    <p class="desc">Light is a form of electromagnetic radiation that is visible to the human eye. It is made up of photons, which are tiny, massless particles that travel in waves.</p>
+                    <ul class="list-style-2">
+                      <li>Wave-Particle Duality</li>
+                      <li>Speed</li>
+                      <li>Propagation</li>
+                    </ul>
+                  </div>
+                  <a class="service-link" href="#">
+                    <span>
+                      <i class="fa fa-long-arrow-right" aria-hidden="true"></i>
+
+                    </span>
+                  </a>
+                </div>
+              </div>
+              <div class="service-item-wrap">
+                <div class="service-item style-1">
+                  <div class="service-img">
+                    <img src="assets/images/service/service-6.png" alt="Image">
+                    <span class="item-count">06.</span>
+                  </div>
+                  <div class="service-content">
+                    <h3 class="title"><a href="#">Sustainability</a></h3>
+                    <p class="desc">Sustainability is commonly understood through its three interconnected pillars: environmental, social, and economic.</p>
+                    <ul class="list-style-2">
+                      <li>Environmental Sustainability</li>
+                      <li>Social Sustainability</li>
+                      <li>Economic Sustainability</li>
+                    </ul>
+                  </div>
+                  <a class="service-link" href="#">
+                    <span>
+                      <i class="fa fa-long-arrow-right" aria-hidden="true"></i>
+
+                    </span>
+                  </a>
+                </div>
+              </div>
+
+            </div>
+            <div class="d-lg-none text-center mt-40">
+              <a class="tj-primary-btn" href="#">
+                <div class="btn-inner">
+                  <span class="btn-icon h-icon"><i class="tji-arrow-right"></i></span>
+                  <span class="btn-text">Explore More</span>
+                  <span class="btn-icon"><i class="tji-arrow-right"></i></span>
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- end: Service Section -->
+
+ <!-- start: Project Section -->
+    <section class="tj-project-section overflow-hidden section-gap">
+      <div class="container">
+        <div class="row">
+          <div class="col-12">
+            <div class="sec-heading sec-heading-centered">
+              <span class="sub-title wow fadeInUp" data-wow-delay="0.3s">
+               <i class="fa fa-star" aria-hidden="true"></i>
+
+               Our Services</span>
+              <h2 class="sec-title text-anim">Energy cards,Vertical stack card
+
+</h2>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="container p-0">
+        <div class="row">
+          <div class="col-12">
+            <div class="project-wrapper wow fadeInUp" data-wow-delay=".4s">
+              <div class="swiper project-slider">
+                <div class="swiper-wrapper">
+                  <div class="swiper-slide">
+                    <div class="project-item">
+                      <div class="project-img">
+                        <img src="assets/images/project/project-1.png" alt="">
+                      </div>
+                      <div class="project-content">
+                        <h4 class="title"><a href="#">Energy cards
+</a>
+                        </h4>
+                        <a class="icon-btn" href="#">
+                          <i class="tji-arrow-right-long"></i>
+                        </a>
+                      </div>
+                      <span class="categories"><a href="#">AI Horizon</a></span>
+                    </div>
+                  </div>
+                  <div class="swiper-slide">
+                    <div class="project-item">
+                      <div class="project-img">
+                        <img src="assets/images/project/project-2.png" alt="">
+                      </div>
+                      <div class="project-content">
+                        <h4 class="title"><a href="#">Vertical stack card
+</a>
+                        </h4>
+                        <a class="icon-btn" href="#">
+                          <i class="tji-arrow-right-long"></i>
+                        </a>
+                      </div>
+                      <span class="categories"><a href="#">Quantum</a></span>
+                    </div>
+                  </div>
+                  <div class="swiper-slide">
+                    <div class="project-item">
+                      <div class="project-img">
+                        <img src="assets/images/project/project-3.png" alt="">
+                      </div>
+                      <div class="project-content">
+                        <h4 class="title"><a href="#">Tile card
+</a></h4>
+                        <a class="icon-btn" href="#">
+                          <i class="tji-arrow-right-long"></i>
+                        </a>
+                      </div>
+                      <span class="categories"><a href="#">Quantum</a></span>
+                    </div>
+                  </div>
+                  <div class="swiper-slide">
+                    <div class="project-item">
+                      <div class="project-img">
+                        <img src="assets/images/project/project-4.png" alt="">
+                      </div>
+                      <div class="project-content">
+                        <h4 class="title"><a href="#">Masonry view
+</a>
+                        </h4>
+                        <a class="icon-btn" href="#">
+                          <i class="tji-arrow-right-long"></i>
+                        </a>
+                      </div>
+                      <span class="categories"><a href="#">Innovate</a></span>
+                    </div>
+                  </div>
+                  <div class="swiper-slide">
+                    <div class="project-item">
+                      <div class="project-img">
+                        <img src="assets/images/project/project-6.png" alt="">
+                      </div>
+                      <div class="project-content">
+                        <h4 class="title"><a href="#">Lights</a>
+                        </h4>
+                        <a class="icon-btn" href="#">
+                          <i class="tji-arrow-right-long"></i>
+                        </a>
+                      </div>
+                      <span class="categories"><a href="#">Innovate</a></span>
+                    </div>
+                  </div>
+                </div>
+                <div class="swiper-pagination-area"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- end: Project Section -->
+
+
+    <!-- start: Project Section -->
+    <section class="tj-project-section overflow-hidden section-gap">
+      <div class="container">
+        <div class="row">
+          <div class="col-12">
+            <div class="sec-heading sec-heading-centered">
+              <span class="sub-title wow fadeInUp" data-wow-delay="0.3s">
+               <i class="fa fa-star" aria-hidden="true"></i>
+
+                Our
+                Projects</span>
+              <h2 class="sec-title text-anim">Energy cards,Vertical stack card
+
+</h2>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="container p-0">
+        <div class="row">
+          <div class="col-12">
+            <div class="project-wrapper wow fadeInUp" data-wow-delay=".4s">
+              <div class="swiper project-slider">
+                <div class="swiper-wrapper">
+                  <div class="swiper-slide">
+                    <div class="project-item">
+                      <div class="project-img">
+                        <img src="assets/images/project/project-1.png" alt="">
+                      </div>
+                      <div class="project-content">
+                        <h4 class="title"><a href="#">Energy cards
+</a>
+                        </h4>
+                        <a class="icon-btn" href="#">
+                          <i class="tji-arrow-right-long"></i>
+                        </a>
+                      </div>
+                      <span class="categories"><a href="#">AI Horizon</a></span>
+                    </div>
+                  </div>
+                  <div class="swiper-slide">
+                    <div class="project-item">
+                      <div class="project-img">
+                        <img src="assets/images/project/project-2.png" alt="">
+                      </div>
+                      <div class="project-content">
+                        <h4 class="title"><a href="#">Vertical stack card
+</a>
+                        </h4>
+                        <a class="icon-btn" href="#">
+                          <i class="tji-arrow-right-long"></i>
+                        </a>
+                      </div>
+                      <span class="categories"><a href="#">Quantum</a></span>
+                    </div>
+                  </div>
+                  <div class="swiper-slide">
+                    <div class="project-item">
+                      <div class="project-img">
+                        <img src="assets/images/project/project-3.png" alt="">
+                      </div>
+                      <div class="project-content">
+                        <h4 class="title"><a href="#">Tile card
+</a></h4>
+                        <a class="icon-btn" href="#">
+                          <i class="tji-arrow-right-long"></i>
+                        </a>
+                      </div>
+                      <span class="categories"><a href="#">Quantum</a></span>
+                    </div>
+                  </div>
+                  <div class="swiper-slide">
+                    <div class="project-item">
+                      <div class="project-img">
+                        <img src="assets/images/project/project-4.png" alt="">
+                      </div>
+                      <div class="project-content">
+                        <h4 class="title"><a href="#">Masonry view
+</a>
+                        </h4>
+                        <a class="icon-btn" href="#">
+                          <i class="tji-arrow-right-long"></i>
+                        </a>
+                      </div>
+                      <span class="categories"><a href="#">Innovate</a></span>
+                    </div>
+                  </div>
+                  <div class="swiper-slide">
+                    <div class="project-item">
+                      <div class="project-img">
+                        <img src="assets/images/project/project-6.png" alt="">
+                      </div>
+                      <div class="project-content">
+                        <h4 class="title"><a href="#">Lights</a>
+                        </h4>
+                        <a class="icon-btn" href="#">
+                          <i class="tji-arrow-right-long"></i>
+                        </a>
+                      </div>
+                      <span class="categories"><a href="#">Innovate</a></span>
+                    </div>
+                  </div>
+                </div>
+                <div class="swiper-pagination-area"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- end: Project Section -->
+
+    <!-- start: Testimonial Section -->
+    <!--<section class="tj-testimonial-section section-gap section-gap-x">
+      <div class="container">
+        <div class="row justify-content-between">
+          <div class="col-lg-6">
+            <div class="content-wrap">
+              <div class="sec-heading">
+                <span class="sub-title wow fadeInUp" data-wow-delay="0.3s">
+                 <i class="fa fa-star" aria-hidden="true"></i>
+                  Innovating
+                  Together</span>
+                <h2 class="sec-title text-anim">Trusted Collaborations Leading Innovators</h2>
+              </div>
+              <p class="desc wow fadeInUp" data-wow-delay=".3s">Specialize in delivering AI-powered solution
+                revolutionize the way businesses operate. By
+                leveraging the latest.</p>
+              <div class="rating-box wow fadeInUp" data-wow-delay=".3s">
+                <h2 class="title">4.8</h2>
+                <div class="rating-area">
+                  <div class="star-ratings">
+                    <div class="fill-ratings" style="width: 100%">
+                      <span>★★★★★</span>
+                    </div>
+                    <div class="empty-ratings">
+                      <span>★★★★★</span>
+                    </div>
+                  </div>
+                  <span class="rating-text">(80+ Clients Reviews)</span>
+                </div>
+              </div>
+              <div class="slider-navigation d-lg-inline-flex d-none wow fadeInUp" data-wow-delay=".3s">
+                <div class="slider-prev">
+                  <span class="anim-icon">
+                    <i class="fa fa-long-arrow-right" aria-hidden="true"></i>
+
+                    <i class="fa fa-long-arrow-right" aria-hidden="true"></i>
+
+                  </span>
+                </div>
+                <div class="slider-next">
+                  <span class="anim-icon">
+                    <i class="fa fa-long-arrow-right" aria-hidden="true"></i>
+
+                   <i class="fa fa-long-arrow-right" aria-hidden="true"></i>
+
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="testimonial-wrapper wow fadeInUp" data-wow-delay=".5s">
+              <div class="swiper swiper-container testimonial-slider">
+                <span class="quote-icon"><i class="fa fa-quote-left" aria-hidden="true"></i>
+</span>
+                <div class="swiper-wrapper">
+                  <div class="swiper-slide">
+                    <div class="testimonial-item">
+                      <div class="desc">
+                        <p>Working with Ainex has been a game-changer for us. Their AI solutions helped streamline our
+                          operations, resulting in a 30% increase in efficiency within just three months. We couldn’t be
+                          happier with the results. They truly understood our challenges and provided a tailored AI
+                          solution that our expectations.</p>
+                      </div>
+                      <div class="testimonial-author">
+                        <div class="author-inner">
+                          <div class="author-img">
+                            <img src="assets/images/testimonial/client-1.webp" alt="Image">
+                          </div>
+                          <div class="author-header">
+                            <h5 class="title">Ellina Fienne</h5>
+                            <span class="designation">Python Expert</span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="swiper-slide">
+                    <div class="testimonial-item">
+                      <div class="desc">
+                        <p>Working with Ainex has been a game-changer for us. Their AI solutions helped streamline our
+                          operations, resulting in a 30% increase in efficiency within just three months. We couldn’t be
+                          happier with the results. They truly understood our challenges and provided a tailored AI
+                          solution that our expectations.
+                        </p>
+                      </div>
+                      <div class="testimonial-author">
+                        <div class="author-inner">
+                          <div class="author-img">
+                            <img src="assets/images/testimonial/client-2.webp" alt="Image">
+                          </div>
+                          <div class="author-header">
+                            <h4 class="title">Ralph Edwards</h4>
+                            <span class="designation">Co. Founder</span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="swiper-slide">
+                    <div class="testimonial-item">
+                      <div class="desc">
+                        <p>Working with Ainex has been a game-changer for us. Their AI solutions helped streamline our
+                          operations, resulting in a 30% increase in efficiency within just three months. We couldn’t be
+                          happier with the results. They truly understood our challenges and provided a tailored AI
+                          solution that our expectations.
+                        </p>
+                      </div>
+                      <div class="testimonial-author">
+                        <div class="author-inner">
+                          <div class="author-img">
+                            <img src="assets/images/testimonial/client-3.webp" alt="Image">
+                          </div>
+                          <div class="author-header">
+                            <h4 class="title">Devon Lane</h4>
+                            <span class="designation">Co. Founder</span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="swiper-pagination-area pagination-1"></div>
+              </div>
+            </div>
+            <div class="mobile-navigation">
+              <div class="slider-navigation d-inline-flex d-lg-none">
+                <div class="slider-prev">
+                  <span class="anim-icon">
+                  <i class="fa fa-long-arrow-right" aria-hidden="true"></i>
+                  <i class="fa fa-long-arrow-right" aria-hidden="true"></i>
+                  </span>
+                </div>
+                <div class="slider-next">
+                  <span class="anim-icon">
+                  <i class="fa fa-long-arrow-right" aria-hidden="true"></i>
+                   <i class="fa fa-long-arrow-right" aria-hidden="true"></i>
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>-->
+    <!-- end: Testimonial Section -->
+
+    <!-- start: Pricing Section -->
+    <!--<section class="tj-pricing-section section-gap">
+      <div class="container">
+        <div class="row">
+          <div class="col-12">
+            <div class="sec-heading sec-heading-centered">
+              <span class="sub-title wow fadeInUp" data-wow-delay="0.3s">
+               
+<i class="fa fa-star" aria-hidden="true"></i>
+                Choose
+                Plan</span>
+              <h2 class="sec-title text-anim">Flexible Pricing, Powerful Tangible Results</h2>
+            </div>
+            <div class="pricing-switcher-area wow fadeInUp" data-wow-delay="0.5s">
+              <div class="pricing-switcher-inner">
+                <span>Monthly</span>
+                <div class="tj-tab-switcher">
+                  <div class="form-check form-switch">
+                    <label class="form-check-label" for="tjTabSwitcher">
+                      <input class="form-check-input tj-tab-switcher__controller" type="checkbox" id="tjTabSwitcher">
+                    </label>
+                  </div>
+                </div>
+                <span>Yearly (Save 15%)</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="row">
+          <div class="col-12">
+            <div class="tab-content wow fadeInUp" data-wow-delay=".3s">
+              <div id="tab1" class="tab-pane fade show active">
+                <div class="row row-gap-4">
+                  <div class="col-xl-4 col-md-6">
+                    <div class="pricing-box style-1">
+                      <div class="pricing-box-inner">
+                        <div class="pricing-badge">
+                          <span><span>50% off</span></span>
+                        </div>
+                        <div class="pricing-header">
+                          <h6 class="package-name">Basic</h6>
+                          <div class="package-price">
+                            <span class="package-currency">$</span>
+                            <span class="price-number" data-year-price="30" data-month-price="20">20</span>
+                            <span class="package-period" data-year-period="/year"
+                              data-month-period="/month">/month</span>
+                          </div>
+                          <div class="package-desc">
+                            <p>Specialize in delivering AI-powered solution revolutionize the way businesses.</p>
+                          </div>
+                          <div class="pricing-btn">
+                            <a class="text-btn" href="#">
+                              <span class="btn-text"><span>Chose Package</span></span>
+                              <span class="btn-icon"><i class="fa fa-long-arrow-right" aria-hidden="true"></i></span>
+                            </a>
+                          </div>
+                        </div>
+                        <div class="list-style-3">
+                          <h6 class="title">Included:</h6>
+                          <ul>
+                            <li><i class="fa fa-check" aria-hidden="true"></i>
+AI-powered tools for businesses</li>
+                            <li>
+                             <i class="fa fa-check" aria-hidden="true"></i>
+10 hours of tech support</li>
+                            <li>
+                            <i class="fa fa-check" aria-hidden="true"></i>
+Basic data analysis</li>
+                            <li>
+                          <i class="fa fa-check" aria-hidden="true"></i>
+Email support</li>
+                            <li>
+                              <i class="fa fa-check" aria-hidden="true"></i>
+Access to online resources</li>
+                            <li>
+                             <i class="fa fa-check" aria-hidden="true"></i>
+Reporting & Tutorials</li>
+                          </ul>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-xl-4 col-md-6">
+                    <div class="pricing-box style-1 active">
+                      <div class="pricing-box-inner">
+                        <div class="pricing-badge">
+                          <span><span>Popular</span></span>
+                        </div>
+                        <div class="pricing-header">
+                          <h6 class="package-name">Pro Plan</h6>
+                          <div class="package-price">
+                            <span class="package-currency">$</span>
+                            <span class="price-number" data-year-price="90" data-month-price="60">60</span>
+                            <span class="package-period" data-year-period="/year"
+                              data-month-period="/month">/month</span>
+                          </div>
+                          <div class="package-desc">
+                            <p>Specialize in delivering AI-powered solution revolutionize the way businesses.</p>
+                          </div>
+                          <div class="pricing-btn">
+                            <a class="text-btn" href="#">
+                              <span class="btn-text"><span>Chose Package</span></span>
+                              <span class="btn-icon">
+                              <i class="fa fa-long-arrow-right" aria-hidden="true"></i>
+                              </span>
+                            </a>
+                          </div>
+                        </div>
+                        <div class="list-style-3">
+                          <h6 class="title">Included:</h6>
+                          <ul>
+                            <li>
+                              <i class="fa fa-check" aria-hidden="true"></i>
+                              Everything in the Basic Plan</li>
+                            <li>
+                             <i class="fa fa-check" aria-hidden="true"></i>
+                              Advanced AI solutions</li>
+                            <li>
+                             <i class="fa fa-check" aria-hidden="true"></i>
+                              50 hours of tech support</li>
+                            <li>
+                             <i class="fa fa-check" aria-hidden="true"></i>
+                              Customizable data dashboards</li>
+                            <li>
+                              <i class="fa fa-check" aria-hidden="true"></i>
+                              Priority email & phone</li>
+                            <li>
+                             <i class="fa fa-check" aria-hidden="true"></i>
+                              System optimizations</li>
+                          </ul>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-xl-4 col-md-6">
+                    <div class="pricing-box style-1">
+                      <div class="pricing-box-inner">
+                        <div class="pricing-badge">
+                          <span><span>Essential</span></span>
+                        </div>
+                        <div class="pricing-header">
+                          <h6 class="package-name">Premium</h6>
+                          <div class="package-price">
+                            <span class="package-currency">$</span>
+                            <span class="price-number" data-year-price="120" data-month-price="90">90</span>
+                            <span class="package-period" data-year-period="/year"
+                              data-month-period="/month">/month</span>
+                          </div>
+                          <div class="package-desc">
+                            <p>Specialize in delivering AI-powered solution revolutionize the way businesses.</p>
+                          </div>
+                          <div class="pricing-btn">
+                            <a class="text-btn" href="#">
+                              <span class="btn-text"><span>Chose Package</span></span>
+                              <span class="btn-icon">
+                             <i class="fa fa-long-arrow-right" aria-hidden="true"></i>
+                              </span>
+                            </a>
+                          </div>
+                        </div>
+                        <div class="list-style-3">
+                          <h6 class="title">Included:</h6>
+                          <ul>
+                            <li>
+                            <i class="fa fa-check" aria-hidden="true"></i>
+
+                            Everything in the Pro Plan</li>
+                            <li>
+                             <i class="fa fa-check" aria-hidden="true"></i>
+
+                              Tailored AI solutions</li>
+                            <li>
+                             <i class="fa fa-check" aria-hidden="true"></i>
+
+                              Unlimited tech support</li>
+                            <li>
+                            <i class="fa fa-check" aria-hidden="true"></i>
+
+                              Real-time analytics</li>
+                            <li>
+                            <i class="fa fa-check" aria-hidden="true"></i>
+
+                              24/7 priority support</li>
+                            <li>
+                            <i class="fa fa-check" aria-hidden="true"></i>
+
+                              Full system integration</li>
+                          </ul>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div id="tab2" class="tab-pane fade">
+                <div class="row row-gap-4">
+                  <div class="col-xl-4 col-md-6">
+                    <div class="pricing-box style-1">
+                      <div class="pricing-box-inner">
+                        <div class="pricing-badge">
+                          <span><span>50% off</span></span>
+                        </div>
+                        <div class="pricing-header">
+                          <h6 class="package-name">Basic</h6>
+                          <div class="package-price">
+                            <span class="package-currency">$</span>
+                            <span class="price-number" data-year-price="30" data-month-price="20">30</span>
+                            <span class="package-period" data-year-period="/year"
+                              data-month-period="/month">/year</span>
+                          </div>
+                          <div class="package-desc">
+                            <p>Specialize in delivering AI-powered solution revolutionize the way businesses.</p>
+                          </div>
+                          <div class="pricing-btn">
+                            <a class="text-btn" href="#">
+                              <span class="btn-text"><span>Chose Package</span></span>
+                              <span class="btn-icon">
+                                <i class="fa fa-long-arrow-right" aria-hidden="true"></i>
+                              </span>
+                            </a>
+                          </div>
+                        </div>
+                        <div class="list-style-3">
+                          <h6 class="title">Included:</h6>
+                          <ul>
+                            <li>
+                            <i class="fa fa-check" aria-hidden="true"></i>
+                              AI-powered tools for businesses</li>
+                            <li>
+                             <i class="fa fa-check" aria-hidden="true"></i>
+                              10 hours of tech support</li>
+                            <li>
+                             <i class="fa fa-check" aria-hidden="true"></i>
+                              Basic data analysis</li>
+                            <li>
+                              <i class="fa fa-check" aria-hidden="true"></i>
+                              Email support</li>
+                            <li>
+                             <i class="fa fa-check" aria-hidden="true"></i>
+                              Access to online resources</li>
+                            <li>
+                            <i class="fa fa-check" aria-hidden="true"></i>
+                              Reporting & Tutorials</li>
+                          </ul>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-xl-4 col-md-6">
+                    <div class="pricing-box style-1 active">
+                      <div class="pricing-box-inner">
+                        <div class="pricing-badge">
+                          <span><span>Popular</span></span>
+                        </div>
+                        <div class="pricing-header">
+                          <h6 class="package-name">Pro Plan</h6>
+                          <div class="package-price">
+                            <span class="package-currency">$</span>
+                            <span class="price-number" data-year-price="90" data-month-price="60">90</span>
+                            <span class="package-period" data-year-period="/year"
+                              data-month-period="/month">/year</span>
+                          </div>
+                          <div class="package-desc">
+                            <p>Specialize in delivering AI-powered solution revolutionize the way businesses.</p>
+                          </div>
+                          <div class="pricing-btn">
+                            <a class="text-btn" href="#">
+                              <span class="btn-text"><span>Chose Package</span></span>
+                              <span class="btn-icon">
+                               <i class="fa fa-long-arrow-right" aria-hidden="true"></i>
+
+                              </span>
+                            </a>
+                          </div>
+                        </div>
+                        <div class="list-style-3">
+                          <h6 class="title">Included:</h6>
+                          <ul>
+                            <li>
+                             <i class="fa fa-check" aria-hidden="true"></i>
+                              Everything in the Basic Plan</li>
+                            <li>
+                              <i class="fa fa-check" aria-hidden="true"></i>
+                              Advanced AI solutions</li>
+                            <li>
+                             <i class="fa fa-check" aria-hidden="true"></i>
+                              50 hours of tech support</li>
+                            <li>
+                               <i class="fa fa-check" aria-hidden="true"></i>
+                              Customizable data dashboards</li>
+                            <li>
+                             <i class="fa fa-check" aria-hidden="true"></i>
+                              Priority email & phone</li>
+                            <li>
+                             <i class="fa fa-check" aria-hidden="true"></i>
+                              System optimizations</li>
+                          </ul>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-xl-4 col-md-6">
+                    <div class="pricing-box style-1">
+                      <div class="pricing-box-inner">
+                        <div class="pricing-badge">
+                          <span><span>Essential</span></span>
+                        </div>
+                        <div class="pricing-header">
+                          <h6 class="package-name">Premium</h6>
+                          <div class="package-price">
+                            <span class="package-currency">$</span>
+                            <span class="price-number" data-year-price="120" data-month-price="90">120</span>
+                            <span class="package-period" data-year-period="/year"
+                              data-month-period="/month">/year</span>
+                          </div>
+                          <div class="package-desc">
+                            <p>Specialize in delivering AI-powered solution revolutionize the way businesses.</p>
+                          </div>
+                          <div class="pricing-btn">
+                            <a class="text-btn" href="#">
+                              <span class="btn-text"><span>Chose Package</span></span>
+                              <span class="btn-icon">
+                               <i class="fa fa-long-arrow-right" aria-hidden="true"></i>
+                              </span>
+                            </a>
+                          </div>
+                        </div>
+                        <div class="list-style-3">
+                          <h6 class="title">Included:</h6>
+                          <ul>
+                            <li>
+                              <i class="fa fa-check" aria-hidden="true"></i>
+                              Everything in the Pro Plan</li>
+                            <li>
+                             <i class="fa fa-check" aria-hidden="true"></i>
+                              Tailored AI solutions</li>
+                            <li>
+                              <i class="fa fa-check" aria-hidden="true"></i>
+                              Unlimited tech support</li>
+                            <li>
+                             <i class="fa fa-check" aria-hidden="true"></i>
+                              Real-time analytics</li>
+                            <li>
+                              <i class="fa fa-check" aria-hidden="true"></i>
+                              24/7 priority support</li>
+                            <li>
+                             <i class="fa fa-check" aria-hidden="true"></i>
+                              Full system integration</li>
+                          </ul>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>--->
+    <!-- end: Pricing Section -->
+
+    <!-- start: Working process Section -->
+   <!---- <div class="tj-working-process section-gap section-gap-x fix">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-6 order-lg-1 order-2">
+            <div class="working-img wow fadeInLeft" data-wow-delay=".3s">
+              <img src="assets/images/process/process-1.png" alt="Image">
+            </div>
+          </div>
+          <div class="col-lg-6 order-lg-2 order-1">
+            <div class="sec-heading">
+              <span class="sub-title wow fadeInUp" data-wow-delay="0.3s">
+              <i class="fa fa-star" aria-hidden="true"></i>
+                How Its
+                Work</span>
+              <h2 class="sec-title text-anim">Building Success, One Step at a Time</h2>
+            </div>
+            <div class="working-process-area">
+              <div class="process-item-wrap wow fadeInUp" data-wow-delay=".3s">
+                <div class="process-item">
+                  <div class="process-icon">
+                    <span><i class="fa fa-search" aria-hidden="true"></i>
+</span>
+                  </div>
+                  <div class="process-content">
+                    <h4 class="title">Discovery & Strategy</h4>
+                    <p class="desc">Understanding client needs, defining goals, and designing tailored AI solutions.</p>
+                  </div>
+                  <div class="process-step">
+                    <span>Step 01.</span>
+                  </div>
+                </div>
+              </div>
+              <div class="process-item-wrap wow fadeInUp" data-wow-delay=".4s">
+                <div class="process-item">
+                  <div class="process-icon">
+                    <span><i class="fa fa-cube" aria-hidden="true"></i>
+</span>
+                  </div>
+                  <div class="process-content">
+                    <h4 class="title">Development & Integration</h4>
+                    <p class="desc">Building, training, and deploying AI models, seamlessly integrating them into
+                      existing
+                      systems.</p>
+                  </div>
+                  <div class="process-step">
+                    <span>Step 02.</span>
+                  </div>
+                </div>
+              </div>
+              <div class="process-item-wrap wow fadeInUp" data-wow-delay=".5s">
+                <div class="process-item">
+                  <div class="process-icon">
+                    <span>
+                    <i class="fa fa-thumbs-up" aria-hidden="true"></i>
+
+
+</span>
+                  </div>
+                  <div class="process-content">
+                    <h4 class="title">Optimization & Support</h4>
+                    <p class="desc">Monitoring performance, refining algorithms, and providing ongoing technical
+                      support.
+                    </p>
+                  </div>
+                  <div class="process-step">
+                    <span>Step 03.</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>-->
+    <!-- end: Working process Section -->
+
+    <!-- start: Blog Section -->
+   <!---- <section class="tj-blog-section section-gap">
+      <div class="container">
+        <div class="row">
+          <div class="col-12">
+            <div class="sec-heading sec-heading-centered wow fadeInUp" data-wow-delay=".3s">
+              <span class="sub-title wow fadeInUp" data-wow-delay="0.3s">
+              <i class="fa fa-star" aria-hidden="true"></i>
+
+                Insights &
+                Updates</span>
+              <h2 class="sec-title text-anim">Read Our Blog & News</h2>
+            </div>
+          </div>
+        </div>
+        <div class="row row-gap-4">
+          <div class="col-xl-4 col-md-6">
+            <div class="blog-item wow fadeInUp" data-wow-delay=".4s">
+              <div class="blog-thumb">
+                <a href="#"><img src="assets/images/blog/blog-1.png" alt="Image"></a>
+                <span class="categories"><a href="#">Quantum</a></span>
+              </div>
+              <div class="blog-content">
+                <div class="blog-meta">
+                  <span>By <a href="#">Brandon</a></span>
+                  <span>Jan 10, 2025</span>
+                </div>
+                <h4 class="title"><a href="#">Unlocking the Power of Data for Business Success.</a></h4>
+              </div>
+            </div>
+          </div>
+          <div class="col-xl-4 col-md-6">
+            <div class="blog-item wow fadeInUp" data-wow-delay=".4s">
+              <div class="blog-thumb">
+                <a href="#"><img src="assets/images/blog/blog-2.webp" alt="Image"></a>
+                <span class="categories"><a href="#">Innovate</a></span>
+              </div>
+              <div class="blog-content">
+                <div class="blog-meta">
+                  <span>By <a href="#">Brandon</a></span>
+                  <span>Jan 10, 2025</span>
+                </div>
+                <h4 class="title"><a href="#">The Future of Work: Embracing Digital Transformation.</a>
+                </h4>
+              </div>
+            </div>
+          </div>
+          <div class="col-xl-4 col-md-6">
+            <div class="blog-item wow fadeInUp" data-wow-delay=".4s">
+              <div class="blog-thumb">
+                <a href="#"><img src="assets/images/blog/blog-3.png" alt="Image"></a>
+                <span class="categories"><a href="#">Smart</a></span>
+              </div>
+              <div class="blog-content">
+                <div class="blog-meta">
+                  <span>By <a href="#">Brandon</a></span>
+                  <span>Jan 10, 2025</span>
+                </div>
+                <h4 class="title"><a href="#">How AI is Revolutionizing Business and Industry Today.</a>
+                </h4>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>--->
+    <!-- end: Blog Section -->
+
+    <!-- start: Cta Section -->
+    <section class="tj-cta-section">
+      <div class="container">
+        <div class="row">
+          <div class="col-12">
+            <div class="cta-area wow fadeInUp" data-wow-delay=".3s">
+              <div class="cta-content">
+                <h2 class="title">Ready to Elevate Your Business with AI?</h2>
+                <a class="tj-primary-btn btn-light" href="#">
+                  <div class="btn-inner">
+                    <span class="btn-icon h-icon">
+                     <i class="fa fa-long-arrow-right" aria-hidden="true"></i>
+
+                    </span>
+                    <span class="btn-text">Get Started Today</span>
+                    <span class="btn-icon">
+                       <i class="fa fa-long-arrow-right" aria-hidden="true"></i>
+
+                    </span>
+                  </div>
+                </a>
+              </div>
+              <div class="cta-img">
+                <img src="assets/images/cta/cta-bg.webp" alt="Image">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- end: Cta Section -->
+  </main>
+
+  <!-- start: Footer Section -->
+  <footer class="tj-footer-section footer-1 section-gap-x">
+    <div class="footer-top-shape"></div>
+    <div class="footer-main-area">
+      <div class="container">
+        <div class="row justify-content-between">
+          <div class="col-xl-3 col-md-6">
+            <div class="footer-widget footer-col-1">
+              <div class="footer-logo">
+                <a href="#">
+                  <img src="assets/images/logos/logo.png" alt="Logo">
+                </a>
+              </div>
+              <div class="footer-text">
+                <p>Understanding client needs, defining goals, and designing tailored AI crafting's solutions.
+                </p>
+              </div>
+              <div class="social-links style-2">
+                <ul>
+                  <li><a href="https://www.facebook.com/" target="_blank">
+                  <i class="fab fa-facebook-square"></i>
+
+
+
+
+                  </a></li>
+                  <li><a href="https://www.linkedin.com/" target="_blank">
+                 <i class="fab fa-linkedin"></i>
+
+
+                  </a></li>
+                  <li><a href="https://www.instagram.com/" target="_blank">
+                  <i class="fab fa-instagram"></i>
+
+
+                  </a></li>
+                
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div class="col-xxl-3 col-xl-3 col-md-6">
+            <div class="footer-widget widget-nav-menu footer-col-2">
+              <h5 class="title">System status</h5>
+              <ul>
+                <li><a href="#">Integration Alerts</a></li>
+                <li><a href="#">Security Alerts</a></li>
+                <li><a href="#">System Status </a></li>
+                <li><a href="#">Blog</a></li>
+                <li><a href="#">Portfolio</a></li>
+                <li><a href="#">Contact Us</a></li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-xl-3 col-md-6">
+            <div class="footer-widget widget-nav-menu footer-col-3">
+              <h5 class="title">Companion apps</h5>
+              <ul>
+                <li><a href="#">iOS and Apple devices</a></li>
+                <li><a href="#">Android and Wear OS</a></li>
+                <li><a href="#">...and more!</a></li>
+               
+              </ul>
+               <h5 class="title">Governance</h5>
+              <ul>
+                <li><a href="#">Privacy Notices</a></li>
+                <li><a href="#">Contributor License Agreement</a></li>
+                <li><a href="#">Terms of Service</a></li>
+                  <li><a href="#">Credits</a></li>
+                    <li><a href="#">License</a></li>
+               
+              </ul>
+            </div>
+          </div>
+          <div class="col-xxl-3 col-xl-3 col-md-6">
+            <div class="footer-widget widget-subscribe footer-col-4">
+              <h3 class="title">Subscribe to Our Newsletter.</h3>
+              <div class="subscribe-form">
+                <form action="#">
+                  <input type="email" name="email" placeholder="Enter email*">
+                  <button type="submit"><i class="tji-plane"></i></button>
+                  <label for="agree"><input id="agree" type="checkbox">Agree to our <a href="#">Terms &
+                      Condition?</a></label>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="tj-copyright-area">
+      <div class="copyright-wrap">
+        <div class="container">
+          <div class="row">
+            <div class="col-12">
+              <div class="copyright-content-area">
+                <div class="copyright-text">
+                  <p>&copy; 2025 <a href="#"
+                      target="_blank">Aisitez</a> All right reserved</p>
+                </div>
+                <div class="copyright-menu">
+                  <ul>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms & Condition</a></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <!-- end: Footer Section -->
+
+  <!-- JS here -->
+  <script src="assets/js/jquery.min.js"></script>
+  <script src="assets/js/bootstrap.bundle.min.js"></script>
+
+  <script src="assets/js/gsap.min.js"></script>
+  <script src="assets/js/gsap-scroll-to-plugin.min.js"></script>
+  <script src="assets/js/gsap-scroll-trigger.min.js"></script>
+  <script src="assets/js/gsap-split-text.min.js"></script>
+  <script src="assets/js/smooth-scroll.min.js"></script>
+
+  <script src="assets/js/jquery.nice-select.min.js"></script>
+  <script src="assets/js/swiper.min.js"></script>
+  <script src="assets/js/waypoints.min.js"></script>
+  <script src="assets/js/counterup.min.js"></script>
+  <script src="assets/js/venobox.min.js"></script>
+  <script src="assets/js/appear.min.js"></script>
+  <script src="assets/js/wow.min.js"></script>
+  <script src="assets/js/meanmenu.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+
+</html>

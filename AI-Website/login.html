@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Bootstrap CSS -->
+    <link href="assets/css/bootstrap.min.css" rel="stylesheet">
+
+    <title>Login</title>
+    <style>
+    body {
+      background: linear-gradient(135deg, #312c52, #ff007f);
+
+    }
+    .login-container {
+      max-width: 400px;
+      margin: 60px auto;
+      padding: 30px;
+      border-radius: 6px;
+      background-color: rgba(0, 0, 0, 0.5) !important;
+    }
+    .btn-next {
+      background-color: #3b82f6;
+      color: #fff;
+    }
+    .btn-next:hover {
+      background-color: #2563eb;
+    }
+    .divider {
+      display: flex;
+      align-items: center;
+      text-align: center;
+      margin: 1.5rem 0;
+    }
+    .divider::before, .divider::after {
+      content: "";
+      flex: 1;
+      border-bottom: 1px solid #ccc;
+    }
+    .divider:not(:empty)::before {
+      margin-right: .75em;
+    }
+    .divider:not(:empty)::after {
+      margin-left: .75em;
+    }
+    .logo-sm {
+      width: 150px;
+      height: auto;
+    }
+    .footer-bg {
+      position: relative;
+      top: 40px;
+    }
+  </style>
+  </head>
+  <body>
+    <div class="login-bg">
+       <div class="container-fluid">
+      <div class="d-flex justify-content-between align-items-center mt-2 mb-2">
+        <!-- Logo -->
+        <div>
+          <img src="assets/images/logos/logo.png" alt="Logo" class="img-fluid logo-sm">
+        </div>
+
+        <!-- Language -->
+        <div>
+          <button class="btn btn-sm btn-outline-secondary d-flex align-items-center gap-2 text-white" style="border:1px solid#fff;">
+            <i class="bi bi-globe2"></i>
+           <span class="text-white">en-US</span>  
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Login Card -->
+    <div class="login-container">
+      <h3 class="mb-4 fw-semibold text-white">Sign In</h3>
+
+      <form>
+        <!-- Email -->
+        <div class="mb-3">
+          <label for="email" class="form-label text-white">Email</label>
+          <input type="email" class="form-control" id="email" placeholder="Enter email">
+        </div>
+
+        <!-- Next button -->
+        <div class="d-grid mb-3">
+          <button type="submit" class="btn btn-next">Next</button>
+        </div>
+
+        <!-- Trouble signing in -->
+        <div class="text-center mb-3">
+          <a href="#" class="text-decoration-underline text-white">Trouble Signing In?</a>
+        </div>
+
+        <!-- Divider -->
+        <div class="divider text-white">Or</div>
+
+        <!-- Create Account -->
+        <div class="d-grid">
+          <button type="button" class="btn btn-light border">Create Account</button>
+        </div>
+      </form>
+    </div>
+
+    <!-- Footer -->
+    <footer class="text-center mt-5 small text-white footer-bg">
+      Aisitez © 2025 &nbsp; | &nbsp; <a href="#" class="text-white" style="text-decoration: none !important;">Privacy & Legal</a> &nbsp; | &nbsp; <a href="#" class="text-white" style="text-decoration: none !important;">Contact</a>
+    </footer>
+  </div>
+
+    </div>
+
+   
+  </body>
+</html>
